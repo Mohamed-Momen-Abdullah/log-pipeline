@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local Logs
+*.log
+app.logs
+
+# Local Output Data
+log_counts.csv
+
+# OS generated files
+.DS_Store
